@@ -38,7 +38,6 @@ EXAMPLES = {
               f_chol=3, f_gluc=2, f_smoke=1, f_alco=0, f_active=0),
 }
 
-
 # =============================================================================
 # CACHE
 # =============================================================================
@@ -231,7 +230,7 @@ def page_dataset():
         label = c1.selectbox("Filter label cardio", ["Semua", 0, 1])
         gender = c2.selectbox("Filter jenis kelamin", ["Semua", 1, 2], format_func=lambda v: GENDER.get(v, v))
         search = c3.text_input("Cari berdasarkan id", placeholder="contoh: 0")
-        years = raw["age"] / 365.25
+        years =raw["age"] = np.floor(raw["age"] / 365.25).astype(int)
         low, high = int(years.min()), int(years.max()) + 1
         age_range = st.slider("Rentang usia (tahun)", low, high, (low, high))
         mask = years.between(*age_range)

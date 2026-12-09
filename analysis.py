@@ -1,9 +1,3 @@
-"""Analisis pendukung (butuh waktu lama), hasilnya disimpan ke models/analysis.json.
-
-Jalankan sekali:  python analysis.py
-Aturan: pemilihan (jumlah fitur, parameter) hanya memakai data training. Data testing hanya dipakai
-untuk MELAPORKAN perbandingan, bukan untuk memilih apa pun. Model utama tidak diubah oleh file ini.
-"""
 import json
 import time
 import warnings
